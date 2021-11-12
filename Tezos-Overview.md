@@ -82,6 +82,8 @@ Documents that explain how the Tezos blockchain can be improved with new and upd
 
 #### FA1.2 asset smart contracts (TZIP-007)
 
+Implements a ledger that maps identities to balances. This ledger implements token transfer operations, as well as approvals for spending tokens from other accounts.
+
 #### FA2 Multi-Asset Interface (TZIP-012)
 
 Very powerful standard that allows for many forms of tokens. It aims to provide significant expressivity to contract developers, allowing them to create new types of tokens while maintaining a common interface standard for wallet integrators and external developers. Supported token types:
@@ -94,4 +96,6 @@ Very powerful standard that allows for many forms of tokens. It aims to provide 
 Successor to FA1.2 that only supports fungible tokens.
 
 #### TZIP-016 Contract Metadata (TZIP-016)
+
+Contract metadata provides information that is not directly used for a contract's operation, whether about the contract's code (e.g. its interface, versioning) or the off-chain meaning of its contents (e.g. an artwork corresponding to an NFT). For instance, an FA1.2 (i.e. ERC20-like) token contract may provide, among its metadata fields, a Michelson function “get-balance” which gives an account's current balance from the storage. The author of the contract can store this information on IPFS and add only an IPFS-URI to the contract's storage.
 
