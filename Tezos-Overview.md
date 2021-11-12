@@ -1,20 +1,20 @@
-## Tezos Overview
+# Tezos Overview
 
 Tezos is a public, open-source blockchain protocol relying on a low power consumption and energy-efficient consensus.
-It was to designed to keep the best bits from the early blockchains like Bitcoin or Ethereum and overcome their existing defects:
+It is designed to keep the best bits from the early blockchains like Bitcoin or Ethereum and overcome their existing defects:
 
 - "hard forks" are highly complex and risky processes to update blockchains by splitting them into two
 - the heavy uses of Proof-of-Work consensus is highly energy consuming and concentrate this activity on mining facilities
 - the lack of code verifiability of the main smart contract's low-level languages, reducing trust in the reliability of code
 
-### Accounts
+## Accounts
 
 Like in Ethereum, Tezos uses 2 types of accounts:
 
 1. Classic accounts with a primary address, to store tez (ꜩ)
 2. Smart contract accounts with an address, storing code and tez (ꜩ)
 
-### Gas and Storage Costs
+## Gas and Storage Costs
 
 Fee model in Tezos is more complicated than the Ethereum one. The most important bits are:
 
@@ -22,11 +22,7 @@ Fee model in Tezos is more complicated than the Ethereum one. The most important
 2. When you call a contract, the transaction spends gas for reading, deserialising and type-checking the storage. Also, a certain amount of gas gets spent for serialising and writing the storage back to the context. In practice, it means that the larger your code and storage are, the more expensive it is to call your contract, regardless of the number of computations performed. If you have big or unbounded containers in storage, you should most probably use big\*map.
 3. Emitting internal operations is very expensive in terms of gas: there is a fixed cost of 10000 gas for Tezos.get({contract, entrypoint}) plus the cost of reading, deserialising, and type-checking the parameter of the callee.
 
-### History modes
-
-History modes allow a node to require less disk storage. Indeed, depending on the chosen history mode, some parts of the complete chain history can be deleted as they are not required anymore. Three history modes are provided (Full, Rolling, Archive).
-
-### Main Characteristics
+## Main Characteristics
 
 Compared to previous blockchains generation (mainly Bitcoin and Ethereum), Tezos stands out through 3 main characteristics:
 
@@ -34,13 +30,13 @@ Compared to previous blockchains generation (mainly Bitcoin and Ethereum), Tezos
 - LPoS consensus mechanism: consuming far less energy
 - Smart contracts codes can be written with "Michelson" language: facilitating Formal Verification
 
-#### Self-amending governance
+### Self-amending governance
 
 Tezos is a blockchain that can improve itself over time by using a formalized process of upgrade to its protocol. In practice, it is similar to the structure of a corporation, where shareholders get to vote on a future direction for the corporation.
 
 Many other blockchains do not have any form of formal governance structure. Consequently, new projects are often decided by a small group and imposed on the whole ecosystem. This process can results in hard forks, when participants don't agree with the decisions. This can split the chain into two or more chains that can co-exist and split the community. Self-amendment aims to avoid this scenario, by allowing token holders to vote on the future development of the blockchain.
 
-#### Liquid Proof of Stake (LPoS)
+### Liquid Proof of Stake (LPoS)
 
 Tezos has developed LPoS, an evolution of Delegated Proof-of-Stake (DPoS) idea. The current version, in the Florence protocol is "Emmy+".
 
@@ -76,15 +72,15 @@ It consist on:
 - writing a proof. In the proof assistant, one can manually (or assisted by solvers tools) produce a formal proof that the smart contract comply to the given specifications.
 - publishing this proof in order to allow anyone to verify automatically that the smart contract comply to its specifications.
 
-### Tezos Improvement Proposals (TZIPs)
+## Tezos Improvement Proposals (TZIPs)
 
 Documents that explain how the Tezos blockchain can be improved with new and updated standards and concepts, such as smart contract specifications. Accessible under [https://gitlab.com/tezos/tzip](https://gitlab.com/tezos/tzip)
 
-#### FA1.2 asset smart contracts (TZIP-007)
+### FA1.2 asset smart contracts (TZIP-007)
 
 Implements a ledger that maps identities to balances. This ledger implements token transfer operations, as well as approvals for spending tokens from other accounts.
 
-#### FA2 Multi-Asset Interface (TZIP-012)
+### FA2 Multi-Asset Interface (TZIP-012)
 
 Very powerful standard that allows for many forms of tokens. It aims to provide significant expressivity to contract developers, allowing them to create new types of tokens while maintaining a common interface standard for wallet integrators and external developers. Supported token types:
 
@@ -95,7 +91,7 @@ Very powerful standard that allows for many forms of tokens. It aims to provide 
 
 Successor to FA1.2 that only supports fungible tokens.
 
-#### TZIP-016 Contract Metadata (TZIP-016)
+### TZIP-016 Contract Metadata (TZIP-016)
 
 Contract metadata provides information that is not directly used for a contract's operation, whether about the contract's code (e.g. its interface, versioning) or the off-chain meaning of its contents (e.g. an artwork corresponding to an NFT). For instance, an FA1.2 (i.e. ERC20-like) token contract may provide, among its metadata fields, a Michelson function “get-balance” which gives an account's current balance from the storage. The author of the contract can store this information on IPFS and add only an IPFS-URI to the contract's storage.
 
