@@ -80,9 +80,9 @@ It consist on:
 
 Documents that explain how the Tezos blockchain can be improved with new and updated standards and concepts, such as smart contract specifications. Accessible under [https://gitlab.com/tezos/tzip](https://gitlab.com/tezos/tzip)
 
-#### FA1.2 asset smart contracts (tzip-7)
+#### FA1.2 asset smart contracts (TZIP-007)
 
-#### FA2 Metadata Standard (tzip.12)
+#### FA2 Multi-Asset Interface (TZIP-012)
 
 Very powerful standard that allows for many forms of tokens. It aims to provide significant expressivity to contract developers, allowing them to create new types of tokens while maintaining a common interface standard for wallet integrators and external developers. Supported token types:
 
@@ -92,3 +92,6 @@ Very powerful standard that allows for many forms of tokens. It aims to provide 
 4. multi-asset contracts (equivalent to ERC-1151 on Ethereum).
 
 Successor to FA1.2 that only supports fungible tokens.
+
+#### TZIP-016 Contract Metadata (TZIP-016)
+
