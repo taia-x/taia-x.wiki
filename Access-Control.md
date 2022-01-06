@@ -17,11 +17,11 @@ This would suppose a huge deterrence among providers in the adoption of Taia-x.
 
 we propose a blockchain-based access control which is heavily inspired by the OAuth2.0 authentication process (see following figure).
 
-[[https://github.com/taia-x/taia-x/tree/main/diagrams/data_access/oauth2.png]]
+[[https://github.com/taia-x/taia-x/blob/main/diagrams/data_access/oauth2.png]]
 
 Although this idea is not new (see [[3]](https://arxiv.org/abs/2001.10461)), we proposed a novel aproach in which the token selling smart-contract acts as the verification server and the resource server verifies through a Zero-Knowledge Proof (ZKP) that the requester is the owner of the account which bought the token:
 
-[[https://github.com/taia-x/taia-x/tree/main/diagrams/data_access/offline-zkp.png]]
+[[https://github.com/taia-x/taia-x/blob/main/diagrams/data_access/offline-zkp.png]]
 
 ### Suggested technology
 zk-snarks: https://github.com/meilof/pysnark
